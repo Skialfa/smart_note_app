@@ -1,0 +1,14 @@
+class CategoryModel {
+  final int id;
+  final String name;
+
+  CategoryModel({required this.id, required this.name});
+
+  // Mengubah JSON dari Golang ke Object Dart
+  factory CategoryModel.fromJson(Map<String, dynamic> json) {
+    return CategoryModel(
+      id: json['id'] ?? 0,
+      name: json['name'] ?? '',
+    );
+  }
+}
